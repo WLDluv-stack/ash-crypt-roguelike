@@ -1,4 +1,3 @@
-"""Ashen Crypt (Cripta de Ceniza): un roguelike ASCII para la terminal."""
 
 import argparse
 from contextlib import contextmanager
@@ -177,7 +176,6 @@ class Item:
 
 @contextmanager
 def direct_input():
-    """Lee teclas individuales y restaura la terminal incluso al salir."""
     if os.name == "nt" or not sys.stdin.isatty():
         yield
         return
@@ -330,7 +328,6 @@ class Game:
         return name
 
     def decorate_map(self, rooms):
-        """Viste las salas con agua, columnas y restos sin tocar entradas ni salida."""
         for room_x, room_y in rooms[1:-1]:
             if self.rng.random() < 0.8:
                 water_cells = [(room_x, room_y)]
@@ -353,7 +350,6 @@ class Game:
                     self.map[y][x] = self.rng.choice([",", ":", ";", "^"])
 
     def ensure_room_connections(self, rooms):
-        """Reabre los corredores despues de decorar para que nunca queden bloqueados."""
         for first, second in zip(rooms, rooms[1:]):
             first_x, first_y = first
             second_x, second_y = second
