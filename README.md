@@ -4,6 +4,7 @@
 ![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-brightgreen)
 ![Terminal](https://img.shields.io/badge/terminal-ASCII-000000)
 ![Idiomas](https://img.shields.io/badge/idiomas-ES%20%7C%20EN-blue)
+![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 **Ashen Crypt** es un roguelike ASCII por turnos para la terminal, disponible en español e inglés.
 
@@ -107,3 +108,7 @@ python3 app.py --seed 7
 
 - Python 3 (sin paquetes externos)
 - Una terminal con soporte de colores ANSI para ver el juego a color
+
+## 📄 Licencia
+
+GPL-3.0 — ver [LICENSE](LICENSE).
